@@ -2,6 +2,10 @@
 
 Un contador web elegante y progresivo para tejedores. Registra tus vueltas, sesiones y estadísticas de tejido. Perfectamente optimizado para móviles.
 
+## 🌐 Demo en Línea
+
+**Pruébala ahora:** [https://menaaranza.github.io/Contador-de-vueltas/](https://menaaranza.github.io/Contador-de-vueltas/)
+
 ## ✨ Características
 
 - **📊 Múltiples Proyectos** - Crea tantos proyectos como quieras (bufandas, suéteres, amigurumis, etc.)
